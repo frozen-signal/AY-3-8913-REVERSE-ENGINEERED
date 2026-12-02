@@ -1,0 +1,917 @@
+{
+  "title": "AY-3-8913 layered die overview",
+  "coordinate_system": {
+    "reference": "Ay-3-8913metal.jpg original pixel coordinates",
+    "origin": "top left",
+    "x_direction": "right",
+    "y_direction": "down",
+    "width": 15921,
+    "height": 15816,
+    "physical_scale": "unknown; coordinates are image pixels, not micrometres"
+  },
+  "registration": {
+    "method": "Image-frame alignment only: both full photographs fill the metal photograph's original pixel rectangle.",
+    "metal_original_to_map_matrix": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "acid_original_to_map_matrix": [
+      1.0002513036376202,
+      0,
+      0,
+      1.0002529724260056,
+      0,
+      0
+    ],
+    "local_accuracy": "Unverified. Feature registration is required before cross-view device or net extraction."
+  },
+  "provenance": {
+    "creator": "Sean Riddle",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "specimen_entry": "https://seanriddledecap.blogspot.com/2023/12/gi-ay-3-8913-sound-generator-ay-3-8913.html",
+    "die_inscriptions": [
+      "90-32120 001",
+      "G.I. CORP.",
+      "copyright 1982"
+    ],
+    "changes": "The drawings use aligned, cropped, reduced, grayscale or annotated versions of the original photographs."
+  },
+  "photos": [
+    {
+      "filename": "Ay-3-8913metal.jpg",
+      "original_path": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Ay-3-8913metal.jpg",
+      "original_dimensions": [
+        15921,
+        15816
+      ],
+      "original_bytes": 47981304,
+      "original_sha1": "a1df80166ad47a88e5e7a40e468bda8cf8c2aa5c",
+      "original_sha256": "2f32569ec1bc473fef8a42288731f0490b3a47c17ce062cb8f56c89bbc62c50b"
+    },
+    {
+      "filename": "Ay-3-8913acid.jpg",
+      "original_path": "https://upload.wikimedia.org/wikipedia/commons/8/81/Ay-3-8913acid.jpg",
+      "original_dimensions": [
+        15917,
+        15812
+      ],
+      "original_bytes": 36371710,
+      "original_sha1": "41cf2e4868139dcd09be43d5179e950524204062",
+      "original_sha256": "31253d39d443b41168f70d85529f0a5977b1fb2e745ae8a60bc07ab6065e5437"
+    }
+  ],
+  "pad_numbering": {
+    "count": 23,
+    "first": "PAD_001",
+    "last": "PAD_023",
+    "order": "Clockwise from the leftmost top-edge large bond pad, in the photographs' existing orientation.",
+    "scope": "Eight top/corner pads, five right-edge pads, four bottom pads and six left-edge pads.",
+    "exclusions": "Small corner structures are outside this initial bond-pad catalogue; their functions remain unresolved.",
+    "package_mapping": "The factory test pins are assigned in the pad entries. PAD numbering follows die position.",
+    "stability": "Retain these identifiers when a pad's function is established; do not renumber to match package pins."
+  },
+  "pads": [
+    {
+      "id": "PAD_001",
+      "kind": "visible_bond_pad",
+      "edge": "top",
+      "bbox": [
+        1468,
+        473,
+        572,
+        572
+      ],
+      "center": [
+        1754.0,
+        759.0
+      ],
+      "label_bbox": [
+        1174.0,
+        -410,
+        1160,
+        370
+      ],
+      "package_pin": null,
+      "signal": null,
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_002",
+      "kind": "visible_bond_pad",
+      "edge": "top",
+      "bbox": [
+        3204,
+        473,
+        572,
+        572
+      ],
+      "center": [
+        3490.0,
+        759.0
+      ],
+      "label_bbox": [
+        2910.0,
+        -410,
+        1160,
+        370
+      ],
+      "package_pin": null,
+      "signal": null,
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_003",
+      "kind": "visible_bond_pad",
+      "edge": "top",
+      "bbox": [
+        5324,
+        473,
+        572,
+        572
+      ],
+      "center": [
+        5610.0,
+        759.0
+      ],
+      "label_bbox": [
+        5030.0,
+        -410,
+        1160,
+        370
+      ],
+      "package_pin": null,
+      "signal": null,
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_004",
+      "kind": "visible_bond_pad",
+      "edge": "top",
+      "bbox": [
+        7453,
+        473,
+        572,
+        572
+      ],
+      "center": [
+        7739.0,
+        759.0
+      ],
+      "label_bbox": [
+        7159.0,
+        -410,
+        1160,
+        370
+      ],
+      "package_pin": null,
+      "signal": null,
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_005",
+      "kind": "visible_bond_pad",
+      "edge": "top",
+      "bbox": [
+        9523,
+        473,
+        572,
+        572
+      ],
+      "center": [
+        9809.0,
+        759.0
+      ],
+      "label_bbox": [
+        9229.0,
+        -410,
+        1160,
+        370
+      ],
+      "package_pin": null,
+      "signal": null,
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_006",
+      "kind": "visible_bond_pad",
+      "edge": "top",
+      "bbox": [
+        12020,
+        473,
+        572,
+        572
+      ],
+      "center": [
+        12306.0,
+        759.0
+      ],
+      "label_bbox": [
+        11726.0,
+        -410,
+        1160,
+        370
+      ],
+      "package_pin": null,
+      "signal": null,
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_007",
+      "kind": "visible_bond_pad",
+      "edge": "top",
+      "bbox": [
+        13712,
+        473,
+        572,
+        572
+      ],
+      "center": [
+        13998.0,
+        759.0
+      ],
+      "label_bbox": [
+        13418.0,
+        -410,
+        1160,
+        370
+      ],
+      "package_pin": null,
+      "signal": null,
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_008",
+      "kind": "visible_bond_pad",
+      "edge": "top",
+      "bbox": [
+        14936,
+        866,
+        572,
+        572
+      ],
+      "center": [
+        15222.0,
+        1152.0
+      ],
+      "label_bbox": [
+        14642.0,
+        -410,
+        1160,
+        370
+      ],
+      "package_pin": null,
+      "signal": null,
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_009",
+      "kind": "visible_bond_pad",
+      "edge": "right",
+      "bbox": [
+        14936,
+        3398,
+        587,
+        587
+      ],
+      "center": [
+        15229.5,
+        3691.5
+      ],
+      "label_bbox": [
+        16170,
+        3506.5,
+        1160,
+        370
+      ],
+      "package_pin": null,
+      "signal": null,
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_010",
+      "kind": "visible_bond_pad",
+      "edge": "right",
+      "bbox": [
+        14936,
+        7005,
+        587,
+        587
+      ],
+      "center": [
+        15229.5,
+        7298.5
+      ],
+      "label_bbox": [
+        16170,
+        7113.5,
+        1160,
+        370
+      ],
+      "package_pin": null,
+      "signal": null,
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_011",
+      "kind": "visible_bond_pad",
+      "edge": "right",
+      "bbox": [
+        14826,
+        8279,
+        697,
+        587
+      ],
+      "center": [
+        15174.5,
+        8572.5
+      ],
+      "label_bbox": [
+        16170,
+        8387.5,
+        1160,
+        370
+      ],
+      "package_pin": null,
+      "signal": null,
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_012",
+      "kind": "visible_bond_pad",
+      "edge": "right",
+      "bbox": [
+        14826,
+        10388,
+        697,
+        587
+      ],
+      "center": [
+        15174.5,
+        10681.5
+      ],
+      "label_bbox": [
+        16170,
+        10496.5,
+        1160,
+        370
+      ],
+      "package_pin": null,
+      "signal": null,
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_013",
+      "kind": "visible_bond_pad",
+      "edge": "right",
+      "bbox": [
+        14826,
+        12547,
+        697,
+        587
+      ],
+      "center": [
+        15174.5,
+        12840.5
+      ],
+      "label_bbox": [
+        16170,
+        12655.5,
+        1160,
+        370
+      ],
+      "package_pin": null,
+      "signal": null,
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_014",
+      "kind": "visible_bond_pad",
+      "edge": "bottom",
+      "bbox": [
+        13433,
+        14756,
+        647,
+        672
+      ],
+      "center": [
+        13756.5,
+        15092.0
+      ],
+      "label_bbox": [
+        13176.5,
+        16080,
+        1160,
+        370
+      ],
+      "package_pin": null,
+      "signal": null,
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_015",
+      "kind": "visible_bond_pad",
+      "edge": "bottom",
+      "bbox": [
+        10607,
+        14756,
+        587,
+        672
+      ],
+      "center": [
+        10900.5,
+        15092.0
+      ],
+      "label_bbox": [
+        10320.5,
+        16080,
+        1160,
+        370
+      ],
+      "package_pin": null,
+      "signal": null,
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_016",
+      "kind": "visible_bond_pad",
+      "edge": "bottom",
+      "bbox": [
+        8145,
+        14756,
+        587,
+        672
+      ],
+      "center": [
+        8438.5,
+        15092.0
+      ],
+      "label_bbox": [
+        7858.5,
+        16080,
+        1160,
+        370
+      ],
+      "package_pin": null,
+      "signal": null,
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_017",
+      "kind": "visible_bond_pad",
+      "edge": "bottom",
+      "bbox": [
+        6179,
+        14920,
+        587,
+        517
+      ],
+      "center": [
+        6472.5,
+        15178.5
+      ],
+      "label_bbox": [
+        5892.5,
+        16080,
+        1160,
+        370
+      ],
+      "package_pin": null,
+      "signal": null,
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_018",
+      "kind": "visible_bond_pad",
+      "edge": "left",
+      "bbox": [
+        398,
+        12547,
+        597,
+        587
+      ],
+      "center": [
+        696.5,
+        12840.5
+      ],
+      "label_bbox": [
+        -1660,
+        12655.5,
+        1160,
+        370
+      ],
+      "package_pin": null,
+      "signal": null,
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_019",
+      "kind": "visible_bond_pad",
+      "edge": "left",
+      "bbox": [
+        398,
+        10786,
+        597,
+        587
+      ],
+      "center": [
+        696.5,
+        11079.5
+      ],
+      "label_bbox": [
+        -1660,
+        10894.5,
+        1160,
+        370
+      ],
+      "package_pin": 14,
+      "signal": "TEST IN",
+      "package_pin_evidence": "Assigned by elimination. U01 leads to the Q34 and Q3117 gates and grounded input shunts. See ../../circuit-notes/test-pins-circuits.md#pin-assignment-by-elimination.",
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_020",
+      "kind": "visible_bond_pad",
+      "edge": "left",
+      "bbox": [
+        398,
+        7945,
+        597,
+        587
+      ],
+      "center": [
+        696.5,
+        8238.5
+      ],
+      "label_bbox": [
+        -1660,
+        8053.5,
+        1160,
+        370
+      ],
+      "package_pin": null,
+      "signal": null,
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_021",
+      "kind": "visible_bond_pad",
+      "edge": "left",
+      "bbox": [
+        398,
+        7000,
+        597,
+        587
+      ],
+      "center": [
+        696.5,
+        7293.5
+      ],
+      "label_bbox": [
+        -1660,
+        7108.5,
+        1160,
+        370
+      ],
+      "package_pin": 12,
+      "signal": "TEST OUT",
+      "package_pin_evidence": "Assigned by elimination. U851 is driven through Q3078 and Q3016. See ../../circuit-notes/test-pins-circuits.md#pin-assignment-by-elimination.",
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_022",
+      "kind": "visible_bond_pad",
+      "edge": "left",
+      "bbox": [
+        398,
+        5114,
+        597,
+        587
+      ],
+      "center": [
+        696.5,
+        5407.5
+      ],
+      "label_bbox": [
+        -1660,
+        5222.5,
+        1160,
+        370
+      ],
+      "package_pin": null,
+      "signal": null,
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    },
+    {
+      "id": "PAD_023",
+      "kind": "visible_bond_pad",
+      "edge": "left",
+      "bbox": [
+        398,
+        3652,
+        597,
+        587
+      ],
+      "center": [
+        696.5,
+        3945.5
+      ],
+      "label_bbox": [
+        -1660,
+        3760.5,
+        1160,
+        370
+      ],
+      "package_pin": null,
+      "signal": null,
+      "confidence": "Large peripheral bond-pad face visible in both photographs; outline approximate.",
+      "coordinate_reference": "Original metal-image pixel frame; the removed view uses the existing frame alignment."
+    }
+  ],
+  "supply_review": {
+    "findings": [
+      {
+        "id": "SC_001",
+        "bbox": [
+          14150,
+          1280,
+          600,
+          320
+        ],
+        "related_pads": [
+          "PAD_007",
+          "PAD_008"
+        ],
+        "observation": "Elongated window and four adjacent contacts are covered by one continuous metal feature; the broad local metal route can be followed to PAD_007 in the context view.",
+        "interpretation": "Candidate grounded-gate NMOS input clamp for the PAD_008-side protection path; common gate/one channel terminal would be PAD_007.",
+        "confidence": "Strong visual support for PAD_007 as GND; device roles and substrate/body connection are not independently established.",
+        "crop": "clamp007-detail"
+      },
+      {
+        "id": "SC_002",
+        "bbox": [
+          14850,
+          9500,
+          500,
+          320
+        ],
+        "related_pads": [
+          "PAD_010",
+          "PAD_011"
+        ],
+        "observation": "Elongated window and three adjacent contacts are covered by one continuous metal feature; its wide left branch leads toward the PAD_010 rail in the context view.",
+        "interpretation": "Candidate grounded-gate NMOS input clamp below PAD_011; common gate/one channel terminal would be PAD_010.",
+        "confidence": "Strong visual support for PAD_010 as GND; device roles and substrate/body connection are not independently established.",
+        "crop": "clamp010-detail"
+      },
+      {
+        "id": "SC_003",
+        "bbox": [
+          10880,
+          1450,
+          570,
+          500
+        ],
+        "related_pads": [
+          "PAD_006",
+          "PAD_007",
+          "PAD_020"
+        ],
+        "observation": "Receiver-like structure has a large horizontal window, a smaller vertical window, nearby contacts and another small feature. Its load/gate-bias route has not been followed back to PAD_020.",
+        "interpretation": "Candidate location for a later independent pull-up supply check; no complete inverter netlist is claimed.",
+        "confidence": "Unresolved. Does not independently identify PAD_020 as Vcc.",
+        "crop": "logic-candidate02"
+      }
+    ],
+    "rail_hypotheses": [
+      {
+        "pad": "PAD_007",
+        "candidate_signal": "GND",
+        "status": "strong visual support; not electrically verified",
+        "evidence": [
+          "SC_001"
+        ]
+      },
+      {
+        "pad": "PAD_010",
+        "candidate_signal": "GND",
+        "status": "strong visual support; not electrically verified",
+        "evidence": [
+          "SC_002"
+        ]
+      },
+      {
+        "pad": "PAD_020",
+        "candidate_signal": "Vcc",
+        "status": "by elimination only; independent pull-up check unresolved",
+        "evidence": []
+      }
+    ]
+  },
+  "analog_output_review": {
+    "title": "AY-3-8913 probable analog output group",
+    "candidate_pads": [
+      "PAD_016",
+      "PAD_017",
+      "PAD_018"
+    ],
+    "pad_hypotheses": [
+      {
+        "pad": "PAD_016",
+        "candidate_function": "Analog output",
+        "confidence": "probable",
+        "channel": null,
+        "package_pin": null
+      },
+      {
+        "pad": "PAD_017",
+        "candidate_function": "Analog output",
+        "confidence": "probable",
+        "channel": null,
+        "package_pin": null
+      },
+      {
+        "pad": "PAD_018",
+        "candidate_function": "Analog output",
+        "confidence": "probable",
+        "channel": null,
+        "package_pin": null
+      }
+    ],
+    "banks": [
+      {
+        "id": "AO_001",
+        "name": "West bank",
+        "crop_stem": "west-block",
+        "bbox": [
+          850,
+          10100,
+          1950,
+          2550
+        ],
+        "comparison_rotation_degrees_ccw": 90
+      },
+      {
+        "id": "AO_002",
+        "name": "Southwest bank",
+        "crop_stem": "southwest-block",
+        "bbox": [
+          450,
+          13500,
+          2250,
+          1700
+        ],
+        "comparison_rotation_degrees_ccw": 0
+      },
+      {
+        "id": "AO_003",
+        "name": "South bank",
+        "crop_stem": "south-block",
+        "bbox": [
+          2750,
+          13500,
+          2100,
+          1700
+        ],
+        "comparison_rotation_degrees_ccw": 0
+      }
+    ],
+    "observations": [
+      "Three comparable peripheral banks have repeated small-device rows and a bank of much larger, differently sized apparent transistor gate regions.",
+      "The west bank is rotated relative to the two southern banks; rotating its crop makes the repeated arrangement easier to compare.",
+      "The removed-metal views expose corresponding large channel/window geometries and surrounding contacts."
+    ],
+    "interpretation": "Strong layout support for three DAC/output stages, compatible with the user's proposed pad group and the manufacturer's three analog channels.",
+    "limits": "Group-level hypothesis. Individual bank-to-pad routes, source/gate/drain roles, branch weights and the A/B/C permutation have not been fully extracted. Repetition and size variation do not establish the DAC transfer curve or confirm the supply rails.",
+    "manufacturer_reference": "https://map.grauw.nl/resources/sound/generalinstrument_ay-3-8910.pdf",
+    "manufacturer_statement_used": "Three analog channel outputs are supplied by corresponding D/A converters; amplitude control selects up to 16 output levels."
+  },
+  "da_pad_review": {
+    "title": "Probable multiplexed DA pad group",
+    "candidate_pads": [
+      "PAD_001",
+      "PAD_002",
+      "PAD_003",
+      "PAD_004",
+      "PAD_005",
+      "PAD_006",
+      "PAD_021",
+      "PAD_022"
+    ],
+    "pad_hypotheses": [
+      {
+        "pad": "PAD_001",
+        "candidate_function": "DA data/address bus",
+        "confidence": "probable; group-level assignment",
+        "bit_index": null,
+        "package_pin": null
+      },
+      {
+        "pad": "PAD_002",
+        "candidate_function": "DA data/address bus",
+        "confidence": "probable; group-level assignment",
+        "bit_index": null,
+        "package_pin": null
+      },
+      {
+        "pad": "PAD_003",
+        "candidate_function": "DA data/address bus",
+        "confidence": "probable; group-level assignment",
+        "bit_index": null,
+        "package_pin": null
+      },
+      {
+        "pad": "PAD_004",
+        "candidate_function": "DA data/address bus",
+        "confidence": "probable; group-level assignment",
+        "bit_index": null,
+        "package_pin": null
+      },
+      {
+        "pad": "PAD_005",
+        "candidate_function": "DA data/address bus",
+        "confidence": "probable; group-level assignment",
+        "bit_index": null,
+        "package_pin": null
+      },
+      {
+        "pad": "PAD_006",
+        "candidate_function": "DA data/address bus",
+        "confidence": "probable; group-level assignment",
+        "bit_index": null,
+        "package_pin": null
+      },
+      {
+        "pad": "PAD_021",
+        "candidate_function": "DA data/address bus",
+        "confidence": "probable; group-level assignment",
+        "bit_index": null,
+        "package_pin": null
+      },
+      {
+        "pad": "PAD_022",
+        "candidate_function": "DA data/address bus",
+        "confidence": "probable; group-level assignment",
+        "bit_index": null,
+        "package_pin": null
+      }
+    ],
+    "basis": "User's proposed eight-pad group, repeated peripheral cell layout in both photographs, and the manufacturer's eight-line bidirectional data/address interface on AY-3-8913.",
+    "observations": [
+      "Repeated banks combine large folded device/contact structures with smaller adjacent transistor circuitry.",
+      "PAD_006 has a long metal arm running left into the repeated top bank; circuitry directly below a pad is not sufficient to assign its cell.",
+      "West-edge context includes boundary pads outside the proposed group. Proximity is not treated as a pad-to-cell connection."
+    ],
+    "limits": "No complete per-pad receiver, readback driver, output-enable circuit or register-array connection has been extracted. Bit numbers and package-pin assignments are unassigned. Repeated geometry and a count of eight support a hypothesis, not proof of bidirectional operation.",
+    "manufacturer_reference": "https://map.grauw.nl/resources/sound/generalinstrument_ay-3-8910.pdf",
+    "manufacturer_statement_used": "AY-3-8913 exposes an eight-bit bidirectional DA data/address bus with a high-impedance state and has no general-purpose I/O ports.",
+    "regions": [
+      {
+        "id": "DG_001",
+        "bbox": [
+          350,
+          1150,
+          10600,
+          1950
+        ],
+        "description": "Repeated top peripheral cells; approximate group locator, not a pad-to-cell netlist."
+      },
+      {
+        "id": "DG_002",
+        "bbox": [
+          1300,
+          3650,
+          1900,
+          6150
+        ],
+        "description": "Repeated west peripheral cells; context crosses proposed group boundaries."
+      }
+    ]
+  }
+}

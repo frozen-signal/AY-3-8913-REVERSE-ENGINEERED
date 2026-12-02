@@ -1,0 +1,10 @@
+# One and two ticks early controls.
+# stimulus_sha256 466d2d3cc416772fe7e9fad115a1a8380802894c5924812de8eb2bcd9ac95aef
+# first_rise_fs 5000000 1666667
+# trials 4
+# trial source(T/E) old new measured_span anchor end target_clock write_entry accepted_100MHz accepted_150MHz
+# For the nominal schedule, target_clock is relative to the observed anchor. Zero means no fitted WRITE or accepted difference.
+1 T 32 96 1024 4861967.000000 ns 7442165.000000 ns 10251 0.000000 ns 0 0
+12 T 32 96 512 103278657.000000 ns 105858855.000000 ns 186394 0.000000 ns 0 0
+13 T 32 96 512 108426257.000000 ns 111006455.000000 ns 195607 0.000000 ns 0 0
+24 T 32 96 1024 206842947.000000 ns 209427125.000000 ns 371750 0.000000 ns 0 0

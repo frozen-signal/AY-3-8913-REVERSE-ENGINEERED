@@ -1,0 +1,9 @@
+# Channel A tone intervals, Channel C reference intervals and register readbacks.
+# stimulus_sha256 58f90f0df35ded2e5080974d7a34bd414270ae8c4d317e09e2dfef8be2e9f8ec
+# trials 4
+# trial write_offset_ticks target_ordinal 4_READ_bytes #A A_intervals #C C_intervals #exceptions
+# After each trial: one row per documented exception (Hz phase_fs A_span target_ordinal).
+1 -6 2547 32 32 96 32 7 512 512 512 1024 1536 1536 1536 14 512 512 512 512 512 512 512 512 512 512 512 512 512 512 0
+2 -4 2547 32 32 96 32 7 512 512 512 512 1536 1536 1536 14 512 512 512 512 512 512 512 512 512 512 512 512 512 512 0
+3 -3 2547 32 32 96 32 7 512 512 512 512 1536 1536 1536 14 512 512 512 512 512 512 512 512 512 512 512 512 512 512 0
+4 -2 2547 32 32 96 32 7 512 512 512 512 1536 1536 1536 14 512 512 512 512 512 512 512 512 512 512 512 512 512 512 0

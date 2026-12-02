@@ -1,0 +1,78 @@
+{
+  "format": "EDIF 2 0 0, level 0 NETLIST",
+  "extraction_date": "2026-12-01",
+  "imports": [
+    {
+      "circuit_instances": 134,
+      "connected_pin_faces": 13815,
+      "electrical_nets": 1394,
+      "expanded_wires": 2771,
+      "primitives": {
+        "MOS_CAP": 1,
+        "NMOS": 3652
+      },
+      "reader": "SpyDrNet",
+      "reader_version": "1.13.0",
+      "result": "PASS",
+      "scope": "chip",
+      "terminal_positions": 10958
+    }
+  ],
+  "files": {
+    "AY-3-8913.edf": {
+      "bytes": 1087418,
+      "sha256": "1743c168094183aba1521134cd638a295fa9499a17adfafb038d336c55f014f9",
+      "regenerated_byte_differences": 0
+    },
+    "AY-3-8913.evidence.json": {
+      "bytes": 3452870,
+      "sha256": "1189c2ec9231c93fc01f334d356c9e9e45c2a218340e0457030adfde31feb286",
+      "regenerated_byte_differences": 0
+    }
+  },
+  "source_digests": "Input catalogues, source circuit notes and generator hashes are in each .evidence.json.",
+  "verifier_sha256": "40eb1462393f7a31b18e3a1377eb8700850a1dfa141ad1d61a6ceef5c0d24a21",
+  "test_sha256": "642d2db6f8143425ed8f9e87d49718e4f02395e5f1256e80ef30794b642c8d5e",
+  "execution": {
+    "python": "3.14.6",
+    "reader": "SpyDrNet 1.13.0",
+    "reader_wheel_sha256": "f4c6375ab679ee37a41749fa22ebf9e404d3d01d81d93239c2f11fb2f2747100",
+    "requests": "2.33.1",
+    "cpu": "Catalogue and EDIF parsing, hierarchy expansion, graph comparison, SHA-256 and file I/O.",
+    "regeneration_comparison": "CUDA byte comparison, including a known one-byte mismatch control.",
+    "cuda_device": "NVIDIA GeForce RTX 3080",
+    "cuda_device_ordinal": 0
+  },
+  "corruption_checks": [
+    "Reference-device open detected",
+    "Shorted data bits detected",
+    "Swapped stored outputs detected",
+    "Open E02-09/Q2296 gate detected",
+    "Short from E02-09/Q2301 west channel to its gate detected",
+    "Swapped east and west channels of E02-09/Q2296 detected",
+    "Open E02-09.P3 at its U522 border lead detected",
+    "Open E02-09/Q2318 east GND terminal detected",
+    "Short between the two E02-09 storage conductors U1109 and U1110 detected",
+    "Swapped E02-10 west and east carry bindings detected",
+    "Open D03/Q0515 feedback terminal detected"
+  ],
+  "coverage": {
+    "accesses_without_individual_route": 235,
+    "assigned_terminals": 10958,
+    "catalogued_nets_in_scope": 960,
+    "catalogued_nets_without_edif_endpoints": 0,
+    "circuit_instances": 134,
+    "explicit_nc_accesses": 126,
+    "partial_devices": 0,
+    "physical_row_end_correspondences": 66,
+    "physical_sites": 3639,
+    "primitives": {
+      "MOS_CAP": 1,
+      "NMOS": 3652
+    },
+    "separate_conductor_ports": 0,
+    "shared_B01_occurrences": 6,
+    "terminal_positions": 10958,
+    "unassigned_terminals": 0
+  }
+}
