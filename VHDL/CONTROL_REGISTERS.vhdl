@@ -7,7 +7,6 @@
 -- Project: AY-3-8913-REVERSE-ENGINEERED
 -- Project location: https://github.com/frozen-signal/AY-3-8913-REVERSE-ENGINEERED/
 --
--- This work is licensed under the Creative Commons CC0 1.0 Universal license.
 -- To view a copy of this license, visit:
 -- https://github.com/frozen-signal/AY-3-8913-REVERSE-ENGINEERED/blob/master/LICENSE
 --------------------------------------------------------------------------------

@@ -25405,7 +25405,8 @@
         5770.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/C02",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "C02/",
         "reference_derived_positions": 54,
         "remaining_open_positions": 0
       },
@@ -26951,7 +26952,8 @@
         5770.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/C03",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "C03/",
         "reference_derived_positions": 68,
         "remaining_open_positions": 0
       },
@@ -28456,7 +28458,8 @@
         5770.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/C04",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "C04/",
         "reference_derived_positions": 66,
         "remaining_open_positions": 0
       },
@@ -35452,7 +35455,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/D02",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "D02/",
         "reference_derived_positions": 27,
         "remaining_open_positions": 0
       }
@@ -37161,7 +37165,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/D03",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "D03/",
         "reference_derived_positions": 27,
         "remaining_open_positions": 0
       }
@@ -38883,7 +38888,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/D04",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "D04/",
         "reference_derived_positions": 27,
         "remaining_open_positions": 0
       }
@@ -40562,7 +40568,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/D05",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "D05/",
         "reference_derived_positions": 27,
         "remaining_open_positions": 0
       }
@@ -42241,7 +42248,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/D06",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "D06/",
         "reference_derived_positions": 27,
         "remaining_open_positions": 0
       }
@@ -43920,7 +43928,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/D07",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "D07/",
         "reference_derived_positions": 27,
         "remaining_open_positions": 0
       }
@@ -45599,7 +45608,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/D08",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "D08/",
         "reference_derived_positions": 27,
         "remaining_open_positions": 0
       }
@@ -47278,7 +47288,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/D09",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "D09/",
         "reference_derived_positions": 27,
         "remaining_open_positions": 0
       }
@@ -48957,7 +48968,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/D10",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "D10/",
         "reference_derived_positions": 27,
         "remaining_open_positions": 0
       }
@@ -50636,7 +50648,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/D11",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "D11/",
         "reference_derived_positions": 27,
         "remaining_open_positions": 0
       }
@@ -52315,7 +52328,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/D12",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "D12/",
         "reference_derived_positions": 27,
         "remaining_open_positions": 0
       }
@@ -53994,7 +54008,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/D13",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "D13/",
         "reference_derived_positions": 27,
         "remaining_open_positions": 0
       }
@@ -55673,7 +55688,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/D14",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "D14/",
         "reference_derived_positions": 27,
         "remaining_open_positions": 0
       }
@@ -57352,7 +57368,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/D15",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "D15/",
         "reference_derived_positions": 27,
         "remaining_open_positions": 0
       }
@@ -59033,7 +59050,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/D16",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "D16/",
         "reference_derived_positions": 27,
         "remaining_open_positions": 0
       }
@@ -63835,7 +63853,8 @@
         8306.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E01-02",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E01-02/",
         "reference_derived_positions": 5,
         "remaining_open_positions": 0
       }
@@ -65090,7 +65109,8 @@
         8306.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E01-03",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E01-03/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -66363,7 +66383,8 @@
         8306.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E01-04",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E01-04/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -67648,7 +67669,8 @@
         8306.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E01-05",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E01-05/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -68921,7 +68943,8 @@
         8306.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E01-06",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E01-06/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -70173,7 +70196,8 @@
         8306.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E01-07",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E01-07/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -71442,7 +71466,8 @@
         8306.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E01-08",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E01-08/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -72711,7 +72736,8 @@
         8306.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E01-09",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E01-09/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -73956,7 +73982,8 @@
         8306.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E01-10",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E01-10/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -75198,7 +75225,8 @@
         8306.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E01-11",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E01-11/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -78371,7 +78399,8 @@
         9682.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E02-01",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E02-01/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -79681,7 +79710,8 @@
         9682.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E02-02",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E02-02/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -80982,7 +81012,8 @@
         9682.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E02-03",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E02-03/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -82283,7 +82314,8 @@
         9682.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E02-04",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E02-04/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -83584,7 +83616,8 @@
         9682.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E02-05",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E02-05/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -84885,7 +84918,8 @@
         9682.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E02-06",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E02-06/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -86192,7 +86226,8 @@
         9682.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E02-07",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E02-07/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -87469,7 +87504,8 @@
         9682.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E02-08",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E02-08/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -90889,7 +90925,7 @@
             "site": "M_CTRL_2403"
           }
         ],
-        "evidence": "../circuit-notes/DET-E-tone-and-envelope-periods.md#e02-10-reference-mapping"
+        "evidence": "../../circuit-notes/DET-E-tone-and-envelope-periods.md#e02-10-reference-mapping"
       }
     },
     {
@@ -92193,7 +92229,8 @@
         9682.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E02-11",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E02-11/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -94891,7 +94928,8 @@
         11058.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E03-01",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E03-01/",
         "reference_derived_positions": 54,
         "remaining_open_positions": 0
       },
@@ -96249,7 +96287,8 @@
         11058.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E03-02",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E03-02/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -97553,7 +97592,8 @@
         11058.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E03-03",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E03-03/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -98830,7 +98870,8 @@
         11058.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E03-04",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E03-04/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -100145,7 +100186,8 @@
         11058.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E03-05",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E03-05/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       },
@@ -101453,7 +101495,8 @@
         11058.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E03-06",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E03-06/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -102764,7 +102807,8 @@
         11058.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E03-07",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E03-07/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -104041,7 +104085,8 @@
         11058.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E03-08",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E03-08/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -105330,7 +105375,8 @@
         11058.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E03-09",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E03-09/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -106619,7 +106665,8 @@
         11058.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E03-10",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E03-10/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -107920,7 +107967,8 @@
         11058.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E03-11",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E03-11/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -110570,7 +110618,8 @@
         12444.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E04-01",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E04-01/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -111909,7 +111958,8 @@
         "ports_or_instance_equivalence_inferred": false
       },
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E04-02",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E04-02/",
         "reference_derived_positions": 70,
         "remaining_open_positions": 0
       }
@@ -113200,7 +113250,8 @@
         12444.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E04-03",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E04-03/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -114503,7 +114554,8 @@
         12444.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E04-04",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E04-04/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -115822,7 +115874,8 @@
         12444.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E04-05",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E04-05/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -117131,7 +117184,8 @@
         12444.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E04-06",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E04-06/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -118437,7 +118491,8 @@
         12444.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E04-07",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E04-07/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -119755,7 +119810,8 @@
         12444.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E04-08",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E04-08/",
         "reference_derived_positions": 43,
         "remaining_open_positions": 0
       },
@@ -121088,7 +121144,8 @@
         12444.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E04-09",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E04-09/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -122387,7 +122444,8 @@
         12444.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E04-10",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E04-10/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -123689,7 +123747,8 @@
         12444.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E04-11",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E04-11/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -124964,7 +125023,8 @@
         12444.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E04-12",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E04-12/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -126263,7 +126323,8 @@
         12444.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E04-13",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E04-13/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -127562,7 +127623,8 @@
         12444.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E04-14",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E04-14/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -128837,7 +128899,8 @@
         12444.0
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/E04-15",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "E04-15/",
         "reference_derived_positions": 72,
         "remaining_open_positions": 0
       }
@@ -131885,7 +131948,8 @@
       "svg_frame": "det-f-F02-frame",
       "ports_layer": "det-ports-F02",
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/F02",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "F02/",
         "reference_derived_positions": 41,
         "remaining_open_positions": 0
       },
@@ -132453,7 +132517,8 @@
       "svg_frame": "det-f-F03-frame",
       "ports_layer": "det-ports-F03",
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/F03",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "F03/",
         "reference_derived_positions": 41,
         "remaining_open_positions": 0
       },
@@ -132976,7 +133041,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/G01",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "G01/",
         "reference_derived_positions": 30,
         "remaining_open_positions": 0
       }
@@ -134261,7 +134327,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/G03",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "G03/",
         "reference_derived_positions": 27,
         "remaining_open_positions": 0
       }
@@ -134845,7 +134912,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/G04",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "G04/",
         "reference_derived_positions": 29,
         "remaining_open_positions": 0
       }
@@ -135429,7 +135497,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/G05",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "G05/",
         "reference_derived_positions": 29,
         "remaining_open_positions": 0
       }
@@ -136061,7 +136130,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/G06",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "G06/",
         "reference_derived_positions": 29,
         "remaining_open_positions": 0
       }
@@ -136583,7 +136653,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/G07",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "G07/",
         "reference_derived_positions": 29,
         "remaining_open_positions": 0
       }
@@ -137026,7 +137097,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/G08",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "G08/",
         "reference_derived_positions": 30,
         "remaining_open_positions": 0
       }
@@ -137593,7 +137665,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/G09",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "G09/",
         "reference_derived_positions": 30,
         "remaining_open_positions": 0
       }
@@ -138220,7 +138293,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/G10",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "G10/",
         "reference_derived_positions": 30,
         "remaining_open_positions": 0
       }
@@ -138906,7 +138980,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/G11",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "G11/",
         "reference_derived_positions": 28,
         "remaining_open_positions": 0
       }
@@ -139682,7 +139757,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/G12",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "G12/",
         "reference_derived_positions": 21,
         "remaining_open_positions": 0
       },
@@ -140429,7 +140505,8 @@
         }
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/G13",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "G13/",
         "reference_derived_positions": 30,
         "remaining_open_positions": 0
       }
@@ -141148,7 +141225,8 @@
         "ports_or_instance_equivalence_inferred": false
       },
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/G14",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "G14/",
         "reference_derived_positions": 27,
         "remaining_open_positions": 0
       }
@@ -142788,7 +142866,8 @@
       "svg_frame": "det-h-H02-frame",
       "ports_layer": "det-ports-H02",
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/H02",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "H02/",
         "reference_derived_positions": 41,
         "remaining_open_positions": 0
       }
@@ -143438,7 +143517,8 @@
       "svg_frame": "det-h-H03-frame",
       "ports_layer": "det-ports-H03",
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/H03",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "H03/",
         "reference_derived_positions": 41,
         "remaining_open_positions": 0
       }
@@ -144088,7 +144168,8 @@
       "svg_frame": "det-h-H04-frame",
       "ports_layer": "det-ports-H04",
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/H04",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "H04/",
         "reference_derived_positions": 41,
         "remaining_open_positions": 0
       }
@@ -144576,7 +144657,8 @@
       "svg_frame": "det-h-H05-frame",
       "ports_layer": "det-ports-H05",
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/H05",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "H05/",
         "reference_derived_positions": 37,
         "remaining_open_positions": 0
       }
@@ -145092,7 +145174,8 @@
         13174
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/I01",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "I01/",
         "reference_derived_positions": 36,
         "remaining_open_positions": 0
       }
@@ -146523,7 +146606,8 @@
         13174
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/I03",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "I03/",
         "reference_derived_positions": 36,
         "remaining_open_positions": 0
       }
@@ -147000,7 +147084,8 @@
         13174
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/I04",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "I04/",
         "reference_derived_positions": 36,
         "remaining_open_positions": 0
       }
@@ -147477,7 +147562,8 @@
         13174
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/I05",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "I05/",
         "reference_derived_positions": 36,
         "remaining_open_positions": 0
       }
@@ -147954,7 +148040,8 @@
         13174
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/I06",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "I06/",
         "reference_derived_positions": 36,
         "remaining_open_positions": 0
       }
@@ -148431,7 +148518,8 @@
         13174
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/I07",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "I07/",
         "reference_derived_positions": 36,
         "remaining_open_positions": 0
       }
@@ -148860,7 +148948,8 @@
         13174
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/I08",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "I08/",
         "reference_derived_positions": 36,
         "remaining_open_positions": 0
       }
@@ -149292,7 +149381,8 @@
         13174
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/I09",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "I09/",
         "reference_derived_positions": 36,
         "remaining_open_positions": 0
       }
@@ -149772,7 +149862,8 @@
         13174
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/I10",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "I10/",
         "reference_derived_positions": 36,
         "remaining_open_positions": 0
       }
@@ -150249,7 +150340,8 @@
         13174
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/I11",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "I11/",
         "reference_derived_positions": 36,
         "remaining_open_positions": 0
       }
@@ -150726,7 +150818,8 @@
         13174
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/I12",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "I12/",
         "reference_derived_positions": 36,
         "remaining_open_positions": 0
       }
@@ -151203,7 +151296,8 @@
         13174
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/I13",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "I13/",
         "reference_derived_positions": 36,
         "remaining_open_positions": 0
       }
@@ -151718,7 +151812,8 @@
         13174
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/I14",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "I14/",
         "reference_derived_positions": 36,
         "remaining_open_positions": 0
       }
@@ -152270,7 +152365,8 @@
         13174
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/I15",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "I15/",
         "reference_derived_positions": 36,
         "remaining_open_positions": 0
       }
@@ -152894,7 +152990,7 @@
                   12804.3781,
                   12550.9893
                 ],
-                "record": "working-unboxed-switch-traces-20261201.json",
+                "record": "../../circuit-notes/DET-I-period-register-interface.md#traced-switches-without-outlines",
                 "status": "accepted-external-route",
                 "internal_mapping_status": "accepted-local",
                 "qualification": "The continuous gate Metal for both precharge switches reaches the registered P8 access. This record identifies the I16 end of the conductor."
@@ -152944,7 +153040,7 @@
                   13219.0,
                   12560.129
                 ],
-                "record": "working-unboxed-switch-traces-20261201.json",
+                "record": "../../circuit-notes/DET-I-period-register-interface.md#traced-switches-without-outlines",
                 "status": "accepted-external-route",
                 "internal_mapping_status": "accepted-local",
                 "qualification": "The continuous gate Metal for both precharge switches reaches the registered P8 access. This record identifies the I16 end of the conductor."
@@ -152975,7 +153071,7 @@
                 12804.3781,
                 12550.9893
               ],
-              "record": "working-unboxed-switch-traces-20261201.json",
+              "record": "../../circuit-notes/DET-I-period-register-interface.md#traced-switches-without-outlines",
               "status": "accepted-external-route",
               "internal_mapping_status": "accepted-local",
               "qualification": "The continuous gate Metal for both precharge switches reaches the registered P8 access. This record identifies the I16 end of the conductor."
@@ -152995,7 +153091,7 @@
                 13219.0,
                 12560.129
               ],
-              "record": "working-unboxed-switch-traces-20261201.json",
+              "record": "../../circuit-notes/DET-I-period-register-interface.md#traced-switches-without-outlines",
               "status": "accepted-external-route",
               "internal_mapping_status": "accepted-local",
               "qualification": "The continuous gate Metal for both precharge switches reaches the registered P8 access. This record identifies the I16 end of the conductor."
@@ -153019,7 +153115,8 @@
         13174
       ],
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/I16",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "I16/",
         "reference_derived_positions": 29,
         "remaining_open_positions": 0
       },
@@ -154915,7 +155012,8 @@
       },
       "ports_layer": "det-j-ports-j02",
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/J02",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "J02/",
         "reference_derived_positions": 42,
         "remaining_open_positions": 0
       }
@@ -155590,7 +155688,8 @@
       },
       "ports_layer": "det-j-ports-j03",
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/J03",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "J03/",
         "reference_derived_positions": 42,
         "remaining_open_positions": 0
       }
@@ -156270,7 +156369,8 @@
       },
       "ports_layer": "det-j-ports-j04",
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/J04",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "J04/",
         "reference_derived_positions": 42,
         "remaining_open_positions": 0
       }
@@ -157247,7 +157347,8 @@
         ]
       },
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/J05",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "J05/",
         "reference_derived_positions": 35,
         "remaining_open_positions": 0
       }
@@ -159669,7 +159770,8 @@
       },
       "ports_layer": "det-ports-K01",
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/K01",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "K01/",
         "reference_derived_positions": 227,
         "remaining_open_positions": 0
       },
@@ -165883,7 +165985,8 @@
       },
       "ports_layer": "det-ports-K03",
       "repeat_terminal_evidence": {
-        "source": "repeat-wiring.json#/instances/K03",
+        "source": "../edif/AY-3-8913.evidence.json#/devices",
+        "device_key_prefix": "K03/",
         "reference_derived_positions": 217,
         "remaining_open_positions": 0
       },
